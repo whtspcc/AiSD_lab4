@@ -1,7 +1,7 @@
-path: C:/Users/Daria/Desktop/Учеба/2 курс/3 семестр/2к_Гуськов_АИСД/для 4 лабы/datasets/drones
-train: images/train
-val: images/val
-test: images/test
+path: datasets/orange_cones
+train: train/images
+val: valid/images
+test: test/images
 nc: 1
 names:
-  0: drone
+  0: traffic_cone
